@@ -1,0 +1,67 @@
+[
+  {
+    "scene": "aurora",
+    "elapsed": 7616,
+    "ready": true,
+    "glErr": 0,
+    "moved": 3.3250423061018637,
+    "jumped": 0.7525138063065242,
+    "counts": {
+      "rock": 248786,
+      "snow": 88337,
+      "trees": 1172,
+      "strokes": 112020,
+      "outside": 10920,
+      "inside": 29323
+    },
+    "lifeCounts": {
+      "decorDabs": 5629,
+      "animals": 3,
+      "birds": 9,
+      "motes": 135,
+      "lanterns": 8,
+      "spineTrees": 0,
+      "spineBranches": 0,
+      "spineBarkDabs": 0,
+      "spineCrownDabs": 0,
+      "spineCapsules": 0,
+      "watercolorMaterials": 2
+    },
+    "characterDabs": 4192,
+    "nightMix": 1,
+    "dayMix": 0,
+    "characterMeshes": 7,
+    "shaderPrograms": 44
+  },
+  {
+    "scene": "autumn",
+    "elapsed": 6757,
+    "ready": true,
+    "glErr": 0,
+    "moved": 3.2968223720955265,
+    "jumped": 0.7525207170256181,
+    "counts": {
+      "trees": 3109,
+      "bark": 110469,
+      "leaves": 319138
+    },
+    "lifeCounts": {
+      "decorDabs": 5423,
+      "animals": 3,
+      "birds": 9,
+      "motes": 135,
+      "lanterns": 8,
+      "spineTrees": 4,
+      "spineBranches": 65,
+      "spineBarkDabs": 2650,
+      "spineCrownDabs": 1350,
+      "spineCapsules": 88,
+      "watercolorMaterials": 3
+    },
+    "characterDabs": 4192,
+    "nightMix": 1,
+    "dayMix": 0,
+    "characterMeshes": 7,
+    "shaderPrograms": 29
+  }
+]
