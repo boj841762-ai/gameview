@@ -1,0 +1,32 @@
+{
+  "families": [
+    { "id": "terrain", "name": "Рельеф и тропы", "icon": "terrain", "colors": ["#342a24", "#8c6536", "#e6bd72", "#b8944c"] },
+    { "id": "forest", "name": "Стволы и ветви", "icon": "tree", "colors": ["#30261f", "#80624a", "#bf9870", "#bc783d"] },
+    { "id": "birch", "name": "Берёзы", "icon": "birch", "colors": ["#45413a", "#a9997b", "#e5d8b5", "#d7a755"] },
+    { "id": "foliage", "name": "Кроны и листва", "icon": "leaf", "colors": ["#3c3926", "#a6662c", "#edbd61", "#d18c39"] },
+    { "id": "grass", "name": "Трава и кусты", "icon": "grass", "colors": ["#303923", "#6d773c", "#b9a869", "#b99155"] },
+    { "id": "water", "name": "Вода и дальний план", "icon": "water", "colors": ["#182d3a", "#3c6770", "#91b8ae", "#6b92a9"] },
+    { "id": "snow", "name": "Снег и скалы", "icon": "snow", "colors": ["#26364e", "#7393aa", "#cfe1df", "#85c3bf"] },
+    { "id": "pine", "name": "Хвойные деревья", "icon": "tree", "colors": ["#183333", "#416359", "#a5bcb0", "#72957b"] },
+    { "id": "cabin", "name": "Хижина и постройки", "icon": "home", "colors": ["#33241f", "#805738", "#c49363", "#bc7050"] },
+    { "id": "character", "name": "Путник", "icon": "person", "colors": ["#253249", "#577788", "#adbac1", "#c69c61"] },
+    { "id": "wildlife", "name": "Звери и птицы", "icon": "bird", "colors": ["#482d28", "#9c5739", "#d5ad75", "#e6cba0"] },
+    { "id": "decor", "name": "Декор тропы", "icon": "box", "colors": ["#393123", "#816338", "#b5a06e", "#b38358"] },
+    { "id": "sky", "name": "Небо и сияние", "icon": "sky", "colors": ["#364a60", "#86a4b6", "#ddd7bd", "#c9a57a"] }
+  ],
+  "assets": [
+    { "id": "moss-log", "name": "Мшистое бревно", "category": "Декор", "icon": "log", "colors": ["#443121", "#82704b", "#c7a278", "#7c934c"], "radius": 1.8 },
+    { "id": "fern", "name": "Лесной папоротник", "category": "Растения", "icon": "fern", "colors": ["#263e2c", "#547544", "#a6a95e", "#c1a55e"], "radius": 0.6 },
+    { "id": "silver-birch", "name": "Серебристая берёза", "category": "Деревья", "icon": "birch", "colors": ["#51433c", "#b8a88e", "#ebdcb6", "#d4943e"], "radius": 2.1 },
+    { "id": "shelf-fungi", "name": "Лесные грибы", "category": "Растения", "icon": "mushroom", "colors": ["#663724", "#a9502d", "#e4a868", "#e9d5a0"], "radius": 0.55 },
+    { "id": "moss-rock", "name": "Камень во мху", "category": "Камни", "icon": "rock", "colors": ["#353d33", "#767d52", "#bbac7b", "#9ba052"], "radius": 1.1 },
+    { "id": "candles", "name": "Свечи путника", "category": "Декор", "icon": "candle", "colors": ["#765035", "#ba8960", "#f4dba2", "#ef9444"], "radius": 0.4 },
+    { "id": "snow-spruce", "name": "Заснеженная ель", "category": "Деревья", "icon": "pine", "colors": ["#29413d", "#66877b", "#d7e3d2", "#adc4ba"], "radius": 1.7 },
+    { "id": "meadow-grass", "name": "Золотая трава", "category": "Растения", "icon": "grass", "colors": ["#554728", "#a68a45", "#e1c779", "#d5a050"], "radius": 0.55 },
+    { "id": "berry-shrub", "name": "Ягодный куст", "category": "Растения", "icon": "berries", "colors": ["#474a2a", "#717940", "#a6a161", "#b74131"], "radius": 0.9 },
+    { "id": "stone-cairn", "name": "Каменный тур", "category": "Камни", "icon": "cairn", "colors": ["#41413d", "#7c7562", "#c8bda3", "#998b61"], "radius": 0.65 },
+    { "id": "broken-branch", "name": "Сухая ветвь", "category": "Декор", "icon": "branch", "colors": ["#392b23", "#886c4f", "#c7a77a", "#92935d"], "radius": 1.35 },
+    { "id": "trail-sign", "name": "Указатель тропы", "category": "Декор", "icon": "sign", "colors": ["#483127", "#8f674a", "#d0a56d", "#bf7854"], "radius": 0.6 },
+    { "id": "frost-shard", "name": "Ледяные кристаллы", "category": "Камни", "icon": "crystal", "colors": ["#25455a", "#548fa4", "#bee0e0", "#82bbd6"], "radius": 0.7 }
+  ]
+}
