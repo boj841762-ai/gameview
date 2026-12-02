@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "autumn",
+    "view": "canopy",
+    "ms": 15770.1,
+    "frame": 13,
+    "calls": 47,
+    "triangles": 2547798,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": false
+  },
+  {
+    "scene": "autumn",
+    "view": "path",
+    "ms": 20289.7,
+    "frame": 22,
+    "calls": 47,
+    "triangles": 2547798,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": false
+  },
+  {
+    "scene": "aurora",
+    "view": "pines",
+    "ms": 35325.9,
+    "frame": 13,
+    "calls": 68,
+    "triangles": 2465994,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": false
+  },
+  {
+    "scene": "aurora",
+    "view": "ridge",
+    "ms": 23872.8,
+    "frame": 22,
+    "calls": 68,
+    "triangles": 2465994,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": false
+  },
+  {
+    "scene": "aurora",
+    "view": "cabin",
+    "ms": 24356.1,
+    "frame": 31,
+    "calls": 68,
+    "triangles": 2465994,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": false
+  }
+]

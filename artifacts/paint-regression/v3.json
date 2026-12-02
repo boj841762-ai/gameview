@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "autumn",
+    "view": "bodycam",
+    "ms": 57229.3,
+    "frame": 13,
+    "calls": 223,
+    "triangles": 1915874,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": false
+  },
+  {
+    "scene": "aurora",
+    "view": "pines",
+    "ms": 21081.5,
+    "frame": 16,
+    "calls": 282,
+    "triangles": 1997396,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": true
+  },
+  {
+    "scene": "aurora",
+    "view": "ridge",
+    "ms": 16321.8,
+    "frame": 21,
+    "calls": 289,
+    "triangles": 1921974,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": true
+  },
+  {
+    "scene": "aurora",
+    "view": "cabin",
+    "ms": 17119.5,
+    "frame": 26,
+    "calls": 178,
+    "triangles": 1668588,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": true
+  },
+  {
+    "scene": "aurora",
+    "view": "blade",
+    "ms": 21360.3,
+    "frame": 34,
+    "calls": 205,
+    "triangles": 1753128,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": true
+  }
+]

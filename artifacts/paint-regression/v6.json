@@ -1,0 +1,30 @@
+[
+  {
+    "scene": "aurora",
+    "view": "pines",
+    "ms": 19314.3,
+    "frame": 16,
+    "calls": 283,
+    "triangles": 1997390,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": true
+  },
+  {
+    "scene": "aurora",
+    "view": "blade",
+    "ms": 18138.2,
+    "frame": 24,
+    "calls": 205,
+    "triangles": 1753122,
+    "points": 0,
+    "lines": 0,
+    "glError": 0,
+    "samples": 1,
+    "pixels": 129600,
+    "stencil": true
+  }
+]
